@@ -5,210 +5,232 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Trabajos Prácticos</title></title>
+<title>Ingeniería de Requerimientos - Portfolio</title>
 
 <style>
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background: #f8f6f2;
-  color: #333;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
 }
 
 /* ENCABEZADO */
 
 header {
-   height: 85px;
-  background: #343b46;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 0 30px;
+    background: #343b46;
+    color: white;
+    padding: 25px;
+    text-align: center;
 }
 
 header h1 {
-  font-size: 27px;
-  font-weight: normal;
-  margin: 0;
+    margin: 0;
+    font-size: 28px;
 }
 
- header h3 {
-  font-size: 14px;
-  font-weight: normal;
-  margin: 3px 0 0 0;
-} 
-  
-/* ESTRUCTURA */
+header p {
+    margin: 8px 0 0;
+    color: #ddd;
+}
+
+/* CONTENEDOR PRINCIPAL */
 
 .contenedor {
-  display: flex;
-  min-height: calc(100vh - 85px);
+    display: flex;
+    min-height: calc(100vh - 100px);
 }
 
 /* MENU LATERAL */
 
 aside {
-  width: 260px;
-  flex-shrink: 0;
-  background: #eae5dc;
-  padding: 25px 18px;
+    width: 280px;
+    min-width: 280px;
+    background: #eae5dc;
+    padding: 20px;
 }
 
-.menu-titulo {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #777;
-  margin-bottom: 25px;
+aside h2 {
+    font-size: 20px;
+    color: #343b46;
+    margin-top: 0;
+    border-bottom: 2px solid #c5bdb0;
+    padding-bottom: 12px;
 }
 
-.menu-principal {
-  width: 100%;
-  border: none;
-  background: none;
-  padding: 12px 5px;
-  text-align: left;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  color: #38332e;
-  cursor: pointer;
+.unidad {
+    margin-bottom: 12px;
 }
 
-.menu-principal:hover {
-  color: #755548;
+.unidad-titulo {
+    width: 100%;
+    border: none;
+    background: #d8d0c4;
+    color: #343b46;
+    padding: 13px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
 }
 
-.flecha {
-  display: inline-block;
-  margin-right: 8px;
-  transition: transform .2s;
+.unidad-titulo:hover {
+    background: #c9beaf;
 }
 
-.menu-principal.abierto .flecha {
-  transform: rotate(90deg);
+.trabajos {
+    display: none;
+    padding: 8px 0 0 12px;
 }
 
-/* LISTA DE CUENTOS */
-
-.lista-cuentos {
-  display: none;
-  padding-left: 18px;
+.tp {
+    display: block;
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    text-align: left;
+    cursor: pointer;
+    color: #444;
+    font-size: 14px;
+    border-radius: 4px;
 }
 
-.lista-cuentos.visible {
-  display: block;
+.tp:hover {
+    background: #d8d0c4;
 }
 
-.cuento {
-  display: block;
-  width: 100%;
-  border: none;
-  background: none;
-  text-align: left;
-  padding: 12px 8px;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  color: #514940;
-  cursor: pointer;
-  border-left: 2px solid transparent;
-}
-
-.cuento:hover,
-.cuento.seleccionado {
-  color: #755548;
-  background: #ded6ca;
-  border-left-color: #755548;
+.tp.seleccionado {
+    background: #343b46;
+    color: white;
 }
 
 /* CONTENIDO PRINCIPAL */
 
 main {
-  flex: 1;
-  min-width: 0;
-  padding: 30px;
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
 }
 
-#titulo-cuento {
-  font-size: 27px;
-  font-weight: normal;
-  text-align: center;
-  margin: 0 0 25px;
+main h2 {
+    color: #343b46;
+    margin-top: 0;
 }
+
+.descripcion {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* VISOR */
 
 .visor {
-  width: 100%;
-  height: calc(100vh - 180px);
-  min-height: 500px;
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 7px;
-  overflow: hidden;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    min-height: 550px;
+    height: calc(100vh - 280px);
+    overflow: hidden;
 }
-
-iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-  display: block;
-}
-
-/* PANTALLA INICIAL */
 
 .inicio {
-  height: calc(100vh - 180px);
-  min-height: 400px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: #897d70;
-  font-size: 19px;
+    height: 100%;
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    color: #777;
 }
 
-/* CELULARES */
+.inicio h3 {
+    color: #343b46;
+    font-size: 24px;
+}
 
-@media (max-width: 650px) {
+/* PDF Y WORD */
 
-  header {
-    height: 70px;
-    padding: 0 18px;
-  }
-
-  header h1 {
-    font-size: 22px;
-  }
-
-  .contenedor {
-    display: block;
-    min-height: calc(100vh - 70px);
-  }
-
-  aside {
+#pdf {
     width: 100%;
-    padding: 12px 18px;
-  }
-
-  .menu-titulo {
+    height: 100%;
+    min-height: 550px;
+    border: none;
     display: none;
-  }
+}
 
-  main {
-    padding: 20px 12px;
-  }
+/* TEXTO */
 
-  .visor {
-    height: 75vh;
-  }
+.contenido-texto {
+    display: none;
+    height: 100%;
+    min-height: 550px;
+    overflow-y: auto;
+    padding: 35px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #444;
+}
 
-  #titulo-cuento {
-    font-size: 23px;
-  }
+.contenido-texto h3 {
+    color: #343b46;
+    margin-top: 25px;
+}
+
+.contenido-texto h2 {
+    color: #343b46;
+}
+
+.contenido-texto p {
+    margin-bottom: 15px;
+}
+
+.contenido-texto ul,
+.contenido-texto ol {
+    padding-left: 25px;
+}
+
+.contenido-texto li {
+    margin-bottom: 8px;
+}
+
+/* PIE */
+
+footer {
+    background: #343b46;
+    color: #ddd;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 750px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        min-width: 0;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .visor {
+        height: 650px;
+    }
 }
 </style>
 </head>
@@ -216,98 +238,554 @@ iframe {
 <body>
 
 <header>
-  <h1>Ingeniería de Requerimientos</h1>
-  <h3>Alumno: Adrián Bonino</h3>
+    <h1>Ingeniería de Requerimientos</h1>
+    <p>Portfolio de Trabajos Prácticos - UAI</p>
+    <p>Alumno: Adrián Bonino</p>
 </header>
 
 <div class="contenedor">
 
-  <aside>
+    <aside>
+        <h2>Contenido</h2>
+        <div id="menu"></div>
+    </aside>
 
-    <div class="menu-titulo">NAVEGACIÓN</div>
+    <main>
 
-    <button class="menu-principal" id="boton-menu"
-      onclick="alternarMenu()">
+        <h2 id="titulo-tp">Bienvenido a mi portfolio</h2>
 
-      <span class="flecha">›</span>
-      Trabajos Prácticos
+        <div id="descripcion-tp" class="descripcion">
+            <p>
+                En este espacio se presentan los trabajos prácticos
+                realizados durante la cursada de Ingeniería de
+                Requerimientos de la Universidad Abierta Interamericana.
+            </p>
+            <p>
+                Seleccioná una unidad del menú lateral para consultar
+                los trabajos correspondientes.
+            </p>
+        </div>
 
-    </button>
+        <div class="visor" id="visor">
 
-    <div class="lista-cuentos visible" id="lista-cuentos">
+            <div class="inicio" id="inicio">
+                <h3>Ingeniería de Requerimientos</h3>
+                <p>Seleccioná un trabajo práctico del menú para visualizarlo.</p>
+            </div>
 
-      <!-- AGREGAR CUENTOS AQUÍ -->
+            <iframe id="pdf" title="Visor de documentos"></iframe>
 
-      <button class="cuento seleccionado"
-        onclick="mostrarCuento('El Software como proceso y como producto', 'IngenieríadeRequerimientosTP1.pdf', this)">
-        Software: Producto y Proceso
-      </button>
+            <div id="contenido-texto" class="contenido-texto"></div>
+		<div id="contenido-video" style="display:none;"></div>
 
-      <button class="cuento seleccionado"
-        onclick="mostrarCuento('El Software como proceso y como producto', 'Trabajo_Ingenieria_Requerimientos_Lenguaje_Natural.pdf', this)">
-        Ingeniería de Requerimientos
-      </button>
+        </div>
 
-      <button class="cuento seleccionado"
-        onclick="mostrarCuento('El Software como proceso y como producto', 'IngenieríadeRequerimientosTP1.pdf', this)">
-        Obtención de requerimientos
-      </button>
-
-      <button class="cuento"
-        onclick="mostrarCuento('Lenguaje Natural e Ing. de Requerimientos', 'Trabajo_Ingenieria_Requerimientos_Lenguaje_Natural.pdf', this)">
-        Especificación de Requerimientos.
-      </button>
-      <button class="cuento"
-        onclick="mostrarCuento('Clase 3', 'COntruccion.pdf', this)">
-        Validación de Requerimientos
-      </button>
-
-    </div>
-
-  </aside>
-
-  <main>
-
-    <h2 id="titulo-cuento">El software como proceso y como producto</h2>
-
-    <div class="visor" id="visor">
-      <iframe
-        id="pdf"
-        src="IngenieríadeRequerimientosTP1.pdf#toolbar=0&navpanes=0&view=FitH"
-        title="Lectura del cuento">
-      </iframe>
-    </div>
-
-  </main>
+    </main>
 
 </div>
 
+<footer>
+    Ingeniería de Requerimientos - Universidad Abierta Interamericana
+</footer>
+
 <script>
 
-function alternarMenu() {
+/* =====================================================
+   TRABAJOS PRACTICOS
+   ===================================================== */
 
-  const lista = document.getElementById("lista-cuentos");
-  const boton = document.getElementById("boton-menu");
+const unidades = [
 
-  lista.classList.toggle("visible");
-  boton.classList.toggle("abierto");
+    
+{
+    nombre: "Unidad 1 - Software: Producto y Proceso",
+    trabajos: [
+        {
+            titulo: "Software: Producto y Proceso",
+            tipo: "pdf",
+            archivo: "Ingeniería de Requerimientos - TP1.pdf",
+            descripcion: `
+                <p>
+                    En este trabajo se estudia el concepto de software
+                    desde dos perspectivas: como producto y como proceso.
+                    Se analiza su evolución y se comprende que el software
+                    no está formado únicamente por programas, sino también
+                    por requerimientos, diseños, documentación, datos y
+                    conocimientos necesarios para su desarrollo.
+                </p>
+
+                <p>
+                    También se estudian las características que hacen único
+                    al software y sus principales cualidades, como la
+                    corrección funcional, confiabilidad, robustez,
+                    performance, amistosidad, mantenibilidad y reusabilidad.
+                    Además, se diferencian las cualidades internas y externas
+                    y los distintos intereses del usuario, desarrollador
+                    y responsable del proyecto.
+                </p>
+
+                <p>
+                    Por último, se aborda la deseconomía de escala y el
+                    concepto de proceso según distintos autores. Se analizan
+                    sus actividades, recursos, restricciones, criterios
+                    de entrada y salida, y los productos intermedios y finales.
+                </p>
+
+                <p>
+                    Estos conceptos permiten comprender la importancia
+                    de organizar el desarrollo del software y de aplicar
+                    un proceso de Ingeniería de Requerimientos para
+                    construir productos que respondan a las necesidades
+                    de los usuarios.
+                </p>
+            `
+        }
+    ]
+}
+,
+
+    {
+        nombre: "Unidad 2 - Ingeniería de Requerimientos",
+        trabajos: [
+
+            {
+                titulo: "Lenguaje Natural e Ing. de Requerimientos",
+                tipo: "pdf",
+                archivo: "Trabajo_Ingenieria_Requerimientos_Lenguaje_Natural.pdf",
+                descripcion: `
+                    <p>
+                        Desarrollo de actividades relacionadas con
+                        la identificación y especificación de
+                        requerimientos utilizando lenguaje natural.
+                    </p>
+                `
+            },
+{
+    titulo: "Ensayos - Requerimientos en el Ciclo de Vida",
+    tipo: "texto",
+    archivo: "",
+    descripcion: `
+        <h3>Pregunta 1 - ¿Cómo se articulan los requerimientos en el ciclo de vida?</h3>
+
+        <p>
+            Los requerimientos se articulan a lo largo de todo el ciclo
+            de vida del software. La validación permite comprobar que
+            los requerimientos definidos representen las necesidades
+            reales de los usuarios y del negocio.
+        </p>
+
+        <p>
+            Una técnica que puede utilizarse es la revisión de
+            requerimientos, donde participan usuarios, analistas y
+            desarrolladores para comprobar que sean claros, completos,
+            consistentes y verificables.
+        </p>
+
+        <p>
+            Como producto se obtiene una especificación de requerimientos
+            revisada y validada, que sirve como referencia para las
+            etapas posteriores de diseño, desarrollo y pruebas.
+        </p>
+
+        <h3>Pregunta 2 - Requerimientos y calidad</h3>
+
+        <p>
+            Los requerimientos tienen una relación directa con la calidad
+            del software, ya que permiten definir qué debe hacer el
+            sistema y qué características debe cumplir.
+        </p>
+
+        <p>
+            Un sistema puede funcionar correctamente desde el punto de
+            vista técnico, pero si no satisface las necesidades de los
+            usuarios, difícilmente pueda considerarse un producto
+            de calidad.
+        </p>
+
+        <h3>Pregunta 3 - Impacto positivo y negativo de las prácticas de requerimientos</h3>
+
+        <p>
+            Las prácticas de requerimientos pueden tener un impacto
+            tanto positivo como negativo en un proyecto de software.
+            Cuando se relevan, documentan y validan correctamente,
+            permiten reducir ambigüedades, detectar problemas en
+            etapas tempranas y mejorar la comunicación.
+        </p>
+
+        <p>
+            Por el contrario, una mala gestión puede generar errores,
+            retrabajo, aumento de costos y retrasos.
+        </p>
+
+        <p>
+            Un ejemplo concreto es el desarrollo de un sistema bancario
+            que permita realizar transferencias. Si el requerimiento
+            solamente indica que el cliente podrá transferir dinero
+            a otro cliente, quedan cuestiones sin definir, como qué
+            ocurre si el saldo es insuficiente, si el destinatario
+            no existe o cuáles son los importes mínimos y máximos.
+        </p>
+	    `
+	},
+	{
+                titulo: "Actividad Ingeniería de Requerimientos y Ciclo de Vida",
+                tipo: "pdf",
+                archivo: "Ingeniería de Requerimientos - TP2 - Grupo 5.pdf",
+                descripcion: `
+                    <p>
+                        Trabajo práctico correspondiente a la
+                        construcción y documentación de requerimientos.
+                    </p>
+                `
+         },
+{
+    titulo: "Video - Introducción a Ingeniería de Requerimientos",
+    tipo: "video",
+    archivo: "Ingeniería de Requerimientos - TP2 - Grupo 5.mp4",
+    descripcion: `
+        <p>
+            Video introductorio sobre los conceptos fundamentales
+            de la ingeniería de requerimientos y su importancia
+            en el desarrollo de software.
+        </p>
+    `
+},
+{
+    titulo: "Trabajo Práctico - Sistema de la Biblioteca de la Facultad",
+    tipo: "texto",
+    archivo: "",
+    descripcion: `
+        <h3>Pregunta 1 - Necesidades, deseos y expectativas</h3>
+
+        <p>
+            Considerar el ejercicio del Sistema de la Biblioteca de la Facultad.
+            Enunciar al menos tres ejemplos de necesidades, deseos y expectativas.
+        </p>
+
+        <h4>Necesidades</h4>
+        <ol>
+            <li>Contar con un sistema automatizado para gestionar los materiales de la biblioteca.</li>
+            <li>Poder registrar y consultar los diferentes tipos de materiales bibliográficos: libros de texto, libros de consulta y publicaciones periódicas.</li>
+            <li>Permitir que los usuarios de la Facultad puedan consultar el material disponible y acceder a las bases de datos bibliográficas.</li>
+            <li>Reducir al mínimo el trabajo manual realizado por el personal de la biblioteca.</li>
+        </ol>
+
+        <h4>Deseos</h4>
+        <ol>
+            <li>Que el sistema sea fácil de utilizar y tenga una interfaz sencilla e intuitiva.</li>
+            <li>Que los usuarios puedan realizar búsquedas de material de manera rápida.</li>
+            <li>Que el sistema permita consultar la disponibilidad de los materiales desde cualquier computadora de la Facultad.</li>
+            <li>Que el sistema automatice la mayor cantidad posible de tareas que actualmente se realizan manualmente.</li>
+        </ol>
+
+        <h4>Expectativas</h4>
+        <ol>
+            <li>Que el sistema permita mejorar significativamente la gestión y organización de la biblioteca.</li>
+            <li>Que disminuya el tiempo necesario para realizar las tareas administrativas y de consulta.</li>
+            <li>Que la información sobre los materiales bibliográficos sea confiable y esté siempre actualizada.</li>
+            <li>Que el sistema sea seguro, estable y pueda ser utilizado por todos los usuarios de la Facultad.</li>
+        </ol>
+
+        <hr>
+
+        <h3>Pregunta 2 - Diferencias entre requerimientos del usuario y requerimientos del sistema</h3>
+
+        <p>
+            Los requerimientos del usuario son las necesidades que tiene que satisfacer
+            el sistema según las especificaciones del usuario. Describen lo que el
+            sistema debe hacer y están escritos en lenguaje natural, ya que deben ser
+            comprensibles y verificables por los usuarios.
+        </p>
+
+        <p>
+            Los requerimientos del sistema describen las funcionalidades del sistema
+            en lenguaje técnico y preciso, junto con sus restricciones. Deben ser
+            detallados y precisos para poder ser utilizados por los desarrolladores
+            para construir el sistema.
+        </p>
+
+        <hr>
+
+        <h3>Pregunta 3 - Stakeholders del Sistema de la Biblioteca de la Facultad</h3>
+
+        <p>
+            Los stakeholders son las personas, grupos u organizaciones que tienen
+            interés o pueden verse afectados por el desarrollo y funcionamiento
+            del sistema.
+        </p>
+
+        <ol>
+            <li>
+                <strong>Usuarios de la Facultad:</strong>
+                son quienes utilizarán la biblioteca y el sistema para consultar
+                y acceder al material bibliográfico.
+            </li>
+            <li>
+                <strong>Personal de la biblioteca:</strong>
+                utilizará el sistema para gestionar los materiales y realizar
+                las tareas de administración de la biblioteca.
+            </li>
+            <li>
+                <strong>Secretaría Académica:</strong>
+                es un stakeholder especialmente importante porque la biblioteca
+                depende funcionalmente de esta área.
+            </li>
+            <li>
+                <strong>Decano:</strong>
+                forma parte de la estructura organizacional de la Facultad y
+                puede tener interés en el funcionamiento y resultados del sistema.
+            </li>
+            <li>
+                <strong>Vicedecano:</strong>
+                también forma parte de la estructura de gestión de la Facultad
+                y puede verse involucrado en decisiones relacionadas con el sistema.
+            </li>
+            <li>
+                <strong>Secretaría de Ciencia, Técnica y Postgrado:</strong>
+                puede utilizar o requerir acceso a información y recursos
+                bibliográficos relacionados con sus actividades.
+            </li>
+            <li>
+                <strong>Secretaría de Extensión:</strong>
+                puede tener interés en el acceso a los recursos bibliográficos
+                necesarios para sus actividades.
+            </li>
+            <li>
+                <strong>Dirección de Ingreso:</strong>
+                puede tener interés en los servicios de biblioteca destinados
+                a los ingresantes.
+            </li>
+            <li>
+                <strong>Dirección de Servicios a Graduados:</strong>
+                puede tener interés en los servicios bibliográficos disponibles
+                para los graduados.
+            </li>
+            <li>
+                <strong>Empresa de desarrollo de sistemas:</strong>
+                será responsable de analizar, diseñar, construir e implementar
+                el sistema solicitado por la Facultad.
+            </li>
+        </ol>
+    `
+},{
+                titulo: "Actividad Ingeniería de Requerimientos y Ciclo de Vida",
+                tipo: "pdf",
+                archivo: "TP+Clase+5.pdf",
+                descripcion: `
+                    <p>
+                        Trabajo práctico correspondiente a la
+                        construcción y documentación de requerimientos.
+                    </p>
+                `
+         }
+
+
+        ]
+    },
+
+    {
+        nombre: "Unidad 3 - Obtención de Requerimientos",
+        trabajos: [
+
+            {
+                titulo: "Especificación en Ingeniería de Requerimientos",
+                tipo: "pdf",
+                archivo: "Ingeniería+de+Requerimientos+-+Clase+6.pdf",
+                descripcion: `
+                    <p>
+                        Trabajo práctico correspondiente a la
+                        construcción y documentación de requerimientos.
+                    </p>
+                `
+            }
+
+        ]
+    },
+
+    {
+        nombre: "Unidad 4 - Especificación de Requerimientos",
+        trabajos: [
+
+        ]
+    },
+
+    {
+        nombre: "Unidad 5 - Validación de Requerimientos",
+        trabajos: [
+
+        ]
+    }
+
+];
+
+
+/* =====================================================
+   GENERAR MENU
+   ===================================================== */
+
+function generarMenu() {
+
+    const menu = document.getElementById("menu");
+
+    menu.innerHTML = "";
+
+    unidades.forEach((unidad, indice) => {
+
+        const contenedorUnidad = document.createElement("div");
+        contenedorUnidad.className = "unidad";
+
+        const botonUnidad = document.createElement("button");
+        botonUnidad.className = "unidad-titulo";
+        botonUnidad.textContent = unidad.nombre;
+
+        const listaTrabajos = document.createElement("div");
+        listaTrabajos.className = "trabajos";
+
+        botonUnidad.onclick = function() {
+
+            const estaAbierto = listaTrabajos.style.display === "block";
+
+            document.querySelectorAll(".trabajos").forEach(item => {
+                item.style.display = "none";
+            });
+
+            listaTrabajos.style.display = estaAbierto ? "none" : "block";
+        };
+
+        if (unidad.trabajos.length === 0) {
+
+            const mensaje = document.createElement("p");
+            mensaje.textContent = "Trabajos próximamente";
+            mensaje.style.fontSize = "13px";
+            mensaje.style.color = "#777";
+            mensaje.style.padding = "5px";
+
+            listaTrabajos.appendChild(mensaje);
+
+        } else {
+
+            unidad.trabajos.forEach(trabajo => {
+
+                const botonTP = document.createElement("button");
+                botonTP.className = "tp";
+                botonTP.textContent = trabajo.titulo;
+
+                botonTP.onclick = function() {
+                    mostrarTP(trabajo, botonTP);
+                };
+
+                listaTrabajos.appendChild(botonTP);
+
+            });
+
+        }
+
+        contenedorUnidad.appendChild(botonUnidad);
+        contenedorUnidad.appendChild(listaTrabajos);
+
+        menu.appendChild(contenedorUnidad);
+
+    });
 
 }
 
-function mostrarCuento(titulo, archivo, boton) {
 
-  document.getElementById("titulo-cuento").textContent = titulo;
+/* =====================================================
+   MOSTRAR TRABAJO PRACTICO
+   ===================================================== */
 
-  document.getElementById("pdf").src =
-    archivo + "#toolbar=0&navpanes=0&view=FitH";
 
-  document.querySelectorAll(".cuento").forEach(item => {
-    item.classList.remove("seleccionado");
-  });
+function mostrarTP(trabajo, boton) {
 
-  boton.classList.add("seleccionado");
+    const titulo = document.getElementById("titulo-tp");
+    const descripcion = document.getElementById("descripcion-tp");
+
+    const pdf = document.getElementById("pdf");
+    const inicio = document.getElementById("inicio");
+    const contenidoTexto = document.getElementById("contenido-texto");
+    const contenidoVideo = document.getElementById("contenido-video");
+
+    titulo.textContent = trabajo.titulo;
+
+    descripcion.innerHTML = trabajo.descripcion || "";
+
+    /* OCULTAR TODOS LOS VISORES */
+
+    pdf.style.display = "none";
+    pdf.src = "";
+
+    contenidoTexto.style.display = "none";
+    contenidoTexto.innerHTML = "";
+
+    contenidoVideo.style.display = "none";
+    contenidoVideo.innerHTML = "";
+
+    inicio.style.display = "none";
+
+    /* MOSTRAR PDF */
+
+    if (trabajo.tipo === "pdf") {
+
+        pdf.src = trabajo.archivo + "#toolbar=0&navpanes=0&view=FitH";
+        pdf.style.display = "block";
+
+    }
+
+    /* MOSTRAR WORD */
+
+    else if (trabajo.tipo === "word") {
+
+    const urlArchivo = new URL(
+        trabajo.archivo,
+        window.location.href
+    ).href;
+
+    pdf.src =
+        "https://view.officeapps.live.com/op/embed.aspx?src=" +
+        encodeURIComponent(urlArchivo);
+
+    pdf.style.display = "block";
 
 }
+    /* MOSTRAR TEXTO */
+
+    else if (trabajo.tipo === "texto") {
+
+        contenidoTexto.innerHTML = trabajo.contenido || "";
+        contenidoTexto.style.display = "block";
+
+    }
+
+    /* MOSTRAR VIDEO */
+
+    else if (trabajo.tipo === "video") {
+
+    contenidoVideo.innerHTML = `
+        <video controls autoplay width="100%" preload="metadata">
+            <source src="${trabajo.archivo}" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+    `;
+
+    contenidoVideo.style.display = "block";
+
+}
+
+    /* ACTUALIZAR SELECCION DEL MENU */
+
+    document.querySelectorAll(".tp").forEach(item => {
+        item.classList.remove("seleccionado");
+    });
+
+    boton.classList.add("seleccionado");
+
+}
+
+/* =====================================================
+   INICIAR
+   ===================================================== */
+
+generarMenu();
 
 </script>
 
