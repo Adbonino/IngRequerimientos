@@ -275,8 +275,19 @@ footer {
 
             <iframe id="pdf" title="Visor de documentos"></iframe>
 
+			<div id="contenido-video" style="display:none;">
+    <video id="reproductor-video" controls width="100%" preload="metadata"></video>
+</div>
+
             <div id="contenido-texto" class="contenido-texto"></div>
-		<div id="contenido-video" style="display:none;"></div>
+		<div id="contenido-video" style="display:none; padding:20px;">
+    <video id="reproductor-video"
+           controls
+           playsinline
+           preload="metadata"
+           style="width:100%; max-height:500px;">
+    </video>
+</div>
 
         </div>
 
@@ -721,6 +732,12 @@ function mostrarTP(trabajo, boton) {
     const contenidoTexto = document.getElementById("contenido-texto");
     const contenidoVideo = document.getElementById("contenido-video");
 
+	const reproductor = document.getElementById("reproductor-video");
+
+reproductor.pause();
+reproductor.removeAttribute("src");
+reproductor.load();
+
     titulo.textContent = trabajo.titulo;
 
     descripcion.innerHTML = trabajo.descripcion || "";
@@ -774,14 +791,14 @@ function mostrarTP(trabajo, boton) {
 
     /* MOSTRAR VIDEO */
 
-    else if (trabajo.tipo === "video") {
+   else if (trabajo.tipo === "video") {
 
-    contenidoVideo.innerHTML = `
-        <video controls autoplay width="100%" preload="metadata">
-            <source src="${trabajo.archivo}" type="video/mp4">
-            Tu navegador no soporta videos.
-        </video>
-    `;
+    const reproductor = document.getElementById("reproductor-video");
+
+    reproductor.src = new URL(
+        trabajo.archivo,
+        window.location.href
+    ).href;
 
     contenidoVideo.style.display = "block";
 
