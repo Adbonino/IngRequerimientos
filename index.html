@@ -275,8 +275,13 @@ footer {
 
             <iframe id="pdf" title="Visor de documentos"></iframe>
 
-			<div id="contenido-video" style="display:none;">
-    <video id="reproductor-video" controls width="100%" preload="metadata"></video>
+<div id="contenido-video" style="display:none; padding:20px; height:100%;">
+    <video id="reproductor-video"
+           controls
+           playsinline
+           preload="metadata"
+           style="width:100%; max-height:500px;">
+    </video>
 </div>
 
             <div id="contenido-texto" class="contenido-texto"></div>
@@ -293,7 +298,7 @@ footer {
 
     </main>
 
-</div>
+</div
 
 <footer>
     Ingeniería de Requerimientos - Universidad Abierta Interamericana
