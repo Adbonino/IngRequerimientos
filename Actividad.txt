@@ -1,0 +1,139 @@
+Actividad
+
+
+
+A partir de la entrevista realizada con Martín Ferraro, CEO de Mercury S.A., elaborá y entregá en esta misma clase un documento que incluya:
+
+
+
+1. Informe o minuta de la entrevista
+
+Una síntesis breve de la reunión, con: objetivo de la entrevista; principales necesidades, deseos y expectativas expresadas por el CEO; problemas identificados y funcionalidades esperadas; y aspectos que requieren aclaración o profundización en futuras entrevistas.
+
+
+
+2. Especificación de requerimientos
+
+Identificá y formulá los requerimientos funcionales y no funcionales obtenidos durante la entrevista, tomando como referencia la norma ISO/IEC/IEEE 29148. Para cada requerimiento:
+
+Asigná un identificador único.
+Redactalo de manera clara, precisa y sin ambigüedades.
+Procurá que sea completo, consistente y verificable.
+Diferenciá correctamente los funcionales de los no funcionales.
+
+Importante: los requerimientos deben surgir de la información obtenida durante la entrevista. No incorpores funcionalidades, restricciones o condiciones que el CEO no haya expresado o validado. Cuando la información sea insuficiente, identificá los aspectos pendientes de aclaración.
+
+
+
+Sobre la conversación con Martín Ferraro: tenés que sostener un mínimo de 10 interacciones y un máximo de 30. Cuanto más profundices la entrevista ,repreguntando, reformulando y despejando ambigüedades, mejor va a ser tu informe.
+
+
+
+
+
+
+
+Respuesta
+Mercury S.A. — Informe de entrevista y especificación inicial de requerimientos
+
+Entrevistado: Martín Ferraro, CEO de Mercury S.A.
+
+Rol: CEO
+
+Entrevistador: Adrian Gustavo Bonino
+
+Rol: Analista Funcional
+
+Fecha: 14/10/2026
+
+
+
+1. Informe o minuta de la entrevista
+
+Objetivo de la entrevista
+
+El objetivo de la entrevista fue conocer la opinión de Martín y tener un primer acercamiento con él para poder identificar las principales necesidades del negocio y comprender cuales con sus expectativas cerca de la visibilización del estado de los pedidos y de los reclamos.
+
+En la entrevista se realizaron preguntas abiertas, repreguntas y reformulaciones, con el propósito de tratar de entender que es lo que espera del CEO de la empresa.
+
+Principales necesidades
+
+Durante la entrevista, Martín Ferraro manifestó que quiere que la app se convierta en un ritual, algo que el cliente espera con ganas quiere transformar el proceso actual que describió como frio y poco personalizado.
+
+Las principales necesidades y expectativas identificadas fueron:
+
+El cliente debe poder conocer la ubicación y el avance de su pedido en tiempo real.
+La visualización del seguimiento debe ser dinámica y transmitir movimiento, evitando una presentación que se limite a una barra de progreso convencional.
+El CEO propone notificaciones que generen expectativa y sorpresa, como «¡Tu paquete casi toca la puerta!».
+Se plantea la posibilidad de incorporar un sonido distintivo que permita reconocer la presencia de Mercury.
+La aplicación debe transmitir una imagen limpia, elegante y atractiva.
+El cliente debe sentirse escuchado y acompañado, mediante una interacción fluida.
+El CEO espera que el cliente perciba que la empresa conoce y se preocupa por él.
+Problemas identificados
+
+El seguimiento de los pedidos se realiza mediante mensajes genéricos, correos electrónicos y, ocasionalmente, llamadas.
+La comunicación actual resulta impersonal y poco atractiva.
+La gestión de reclamos se percibe como una interacción que debería ser más cercana, fluida y resolutiva.
+ 
+
+ 
+
+Requerimientos funcionales
+
+RF01- La aplicación deberá permitir al cliente consultar el estado de su pedido durante el proceso de entrega.
+
+RF02- La aplicación deberá permitir al cliente visualizar la ubicación de su pedido durante el proceso de entrega, de acuerdo con la información disponible.
+
+RF03- La aplicación deberá presentar el seguimiento del pedido mediante una representación visual dinámica que muestre su avance hacia la entrega.
+
+RF04 - La aplicación deberá notificar al cliente sobre el avance de su pedido durante el proceso de entrega.
+
+RF05 - La aplicación deberá permitir al cliente gestionar reclamos relacionados con el servicio de entrega.
+
+Requerimientos no funcionales
+
+RNF01 - La interfaz de la aplicación deberá presentar un diseño visual limpio y elegante.
+
+RNF02 - La representación visual del seguimiento deberá transmitir dinamismo y evitar que la experiencia se limite a una barra de progreso convencional.
+
+
+
+
+
+
+
+
+
+
+
+Detalle completo de la entrevista:
+
+Esta es una conversación con una inteligencia artificial y las respuestas se generan automáticamente, por lo que pueden tener sesgo o no ser precisas. Hola, mi nombre es Martín Ferraro. Quiero escuchar tus ideas iniciales sobre el desarrollo de la nueva aplicación móvil de Mercury S.A. Piensa grande. Busco que la app sea como magia para el cliente, sencilla, elegante, impactante. Cuéntame cómo interpretarías la visión y qué elementos crees imprescindibles para lograr una experiencia inolvidable. No quiero tecnicismos, háblame del impacto real.
+Adrian Gustavo Boninohola como estas, mi nombre es Adirna y soy Analista Funcional encargado de ayudarlo con su nueva aplicacion
+Martín Ferraro Adirna, necesito más que soluciones. Quiero ideas que enamoren al usuario, que hagan que abrir la app sea irresistible. Piensa en Apple, en Tesla, en cómo transforman la rutina en algo especial. ¿Qué debe sentir el cliente cuando usa nuestra aplicación? No me hables de botones, háblame de sensaciones. Sorpréndeme.
+Adrian Gustavo BoninoCual es el problema principalde los clietnes que necesita resolver, o cual seria la necesidad de esta nueva applicaicion movil?
+Martín Ferraro El problema es simple: las entregas hoy son grises, monótonas. Quiero convertir cada pedido en una experiencia memorable. El cliente debe sentir control total, transparencia, y emoción. Si la app no fascina, fracasamos. Quiero que el seguimiento del pedido sea tan adictivo como mirar un partido. Quiero que el reclamo se sienta como hablar con un aliado. ¿Cómo harías para que la aplicación despierte entusiasmo y confianza al instante?
+Adrian Gustavo BoninoEs una pregunta interesanto , pero me gusaira obtener mas informacion para poder darle una respuesta concreta. Me podria explicar a qeu se refiere con qeu las entregas con grises y monotonas en la actualidad?
+Martín Ferraro Las entregas hoy son como un trámite bancario: impersonales, aburridas, nadie recuerda el proceso. Falta emoción, falta conexión. Quiero que nuestro cliente sienta que Mercury entiende sus deseos, que el seguimiento sea como ver cómo llega algo valioso a sus manos. Que el reclamo no sea un muro, sino una conversación fluida. Quiero transformar lo rutinario en algo extraordinario. ¿Cómo podríamos darle ese toque mágico a la experiencia? Piensa en lo que emociona y sorprende a la gente, no en lo que esperan del mercado tradicional.
+Adrian Gustavo Boninohoy en dia como hace el cliente para poder ver el estado de su entrega?
+Martín Ferraro Hoy el cliente solo recibe mensajes aburridos, un mail, a veces una llamada, nada emocionante. No hay ritual, no hay sorpresa. Quiero que el cliente vea su pedido llegar en tiempo real, pero de una forma visualmente atractiva, casi como un show. Que sienta que está recibiendo algo especial, no solo una caja. Y cuando reclame, que se sienta escuchado, acompañado, no ignorado. ¿Cómo harías para transformar ese momento en algo memorable?
+Adrian Gustavo Boninoa ver si lo entindeo, qeu el clinete vea en cada momento por donde esta su pedido y pueda visualizar de alguna manera en la app? ver desde el inicoi de la compra hasta qeu llega a su casa el estado y la ubiacion del mismo?
+Martín Ferraro Exacto, pero quiero más que un mapa. Quiero emoción. Imagina que el seguimiento sea como ver la llegada de tu película favorita: animaciones, notificaciones inteligentes, una sensación de expectativa. El cliente debe sentir que ese pedido es único, que Mercury se lo entrega a él, no a cualquiera. ¿Cómo transmitirías esa sensación de exclusividad y sorpresa en la app? Piensa en experiencias, no en funciones.
+Adrian Gustavo Boninoentideo a qeu refiere pero me podria dar un ejemplo de que le gustaria a ustede ver en la aplicacion, entiendo que pu¿odemos incorpoara animacion y notifiaicon pero a usted en particular, imagine qeu tienen su celular en la mano y con la aplicaicon correindo, que le gustaria ver? o qeu tipo de notificaciones pueden llamar su atencion, pesemos que no a todas las personas nos llaman la atencion als mismas cosas. Qeu le gustria ver a usted?
+Martín Ferraro Quiero abrir la aplicación y sentir que el pedido es una misión especial. Por ejemplo, una animación que muestre el vehículo de Mercury acercándose, como un cohete aterrizando. Notificaciones que te hagan sonreír: "¡Tu paquete casi toca la puerta!". Un sonido único, algo distintivo que diga "Mercury está aquí". Visuales limpias, elegantes. Nada de barra aburrida de progreso, quiero ver movimiento, vida. El reclamo debería sentirse como mandarle un mensaje a un amigo y recibir respuesta al instante, sin burocracia. Hazme sentir que la marca me conoce y me cuida. ¿Tienes una idea que pueda lograr esa chispa?
+Adrian Gustavo BoninoPerfecto, yo me queria centrar por ahora en la visualizacion del pedido.
+Martín Ferraro Visualización del pedido, sí. Pero quiero que sea como abrir una caja de sorpresas: que cada paso sea emocionante, no solo informativo. ¿Puedes pensar en una forma de mostrar el trayecto del pedido que haga sentir al cliente que está viendo una aventura? ¿Cómo harías para que ese momento sea inolvidable, no solo útil? Dame una propuesta que impacte, no una función que ya existe en mil apps. Sorpréndeme.
+Adrian Gustavo Boninoentiendo. La idea es que el Cliente se olvide de su pedido y qeu lo mantengamos espectante al mismo y que sietna curioisada por ver la aplicacion para ver qu novedades tenemos para el?
+Martín Ferraro Exactamente. Quiero que la app se convierta en un ritual, algo que el cliente espera con ganas. Que cada vez que la abra encuentre una novedad, una sorpresa, una experiencia diferente. Que sienta que Mercury piensa en él, no en todos. ¿Cómo lograrías esa sensación de anticipación? Dame un ejemplo concreto de cómo transformarías la espera en expectativa positiva. No quiero fórmulas comunes, quiero algo emocionante, algo que te gustaría mostrarle a un amigo.
+Adrian Gustavo BoninoEs dificil darle una resuesta a esa pregunta sin antes conocer a fondo el proceso mediate el cual se entrgan los pedidos. Me podria describir el proiceso actual?
+Martín Ferraro Adirna, el proceso actual es básico: el cliente hace el pedido, espera, recibe mensajes genéricos, y finalmente llega el paquete. No hay conexión, no hay emoción. Es una secuencia lineal, sin personalidad. Lo que quiero es transformar esa rutina en una experiencia emocionante, como un espectáculo. Si solo piensas en pasos, fracasamos. ¿Qué escena crearías para convertir ese viaje en algo memorable, desde el inicio hasta la entrega? Piensa en impacto, ante todo.
+Adrian Gustavo BoninoActualmente Mercury conoce a sus clientes? tiene algun registro de los mismos o pueden no tener registrso de los mismo?
+Martín Ferraro Mercury tiene datos, pero no son suficientes. Tenemos nombres, direcciones, e historiales de pedidos. Nada profundo, nada que nos permita sorprender al cliente. Quiero que la app recoja detalles, preferencias, momentos especiales. Que el sistema entienda a cada usuario como un individuo, no como expediente. ¿Cómo podemos construir esa conexión? Dame una propuesta para que la app se convierta en un asistente personal, no en una plataforma impersonal.
+Adrian Gustavo Boninono se conserva algun hotorial de las compras de lso clietnes como para identifacicar gustos, horarios en lso que compra y demas cuestiones?
+Martín Ferraro Tenemos historial, sí, pero es frío, incompleto. Quiero que la app lea entre líneas: que detecte hábitos, preferencias, incluso fechas especiales. Que el sistema te salude el día de tu cumpleaños, te recomiende lo que te gusta, te sorprenda sin pedirlo. Nada genérico, todo personalizado. ¿Qué propuesta tienes para que Mercury se convierta en el mejor amigo del cliente, no solo en un repartidor? Dame algo audaz, no manuales.
+Adrian Gustavo Boninoperfecto, yo lo voy entendiendo un poco mejor, si le parece podemos dejar aca esta charla para que puede pansar en todo lo que me conto y analizar un poco las opciones qu podmeos brindarle. esta de acuerdo poder tener alguno enravista mas adelante para poder discutir lo qeu pude entender ?
+Martín Ferraro Adirna, quiero resultados, no excusas. Piensa diferente. No espero una lista de tareas, espero ideas que generen impacto. La próxima vez que hablemos, quiero escuchar propuestas que puedan cambiar la forma en que los clientes ven a Mercury. Si necesitas tiempo para inspirarte, úsalo bien. Pero cuando vuelvas, sorpréndeme. No me conformo con lo común, busco excelencia.
+Adrian Gustavo BoninoEsa es la idea,. Me llevo varias cuestiones muy utiks que me sirven para poder acercarle una app mas amigables. no son exucasa soo le pido qeu me deje razonar y asimilar todo lo que clarlamos.
+Martín Ferraro Adirna, está bien. Espero que lo que te lleves no sea solo útil, sino inspirador. La próxima vez quiero sentir que la propuesta brilla, que tiene alma. Piensa en cómo podrías sorprender a alguien, no solo facilitarle la vida. Si Mercury va a liderar, debe soñar en grande. No acepto menos. Sorpréndeme en nuestra próxima charla.
+Adrian Gustavo Boninoperfecto. lo mantengo informado
+Martín Ferraro Adirna, me gusta tu actitud. Quiero que sigas pensando en grande. Cuando vuelvas, espero sentir que la app es revolucionaria, no solo útil. Imagina que eres el cliente y recibes algo que nunca viste antes. Eso es lo que busco. Sorpréndeme, hazme sentir orgullo por Mercury. Avísame cuando tengas ideas que realmente puedan cambiar el juego.
