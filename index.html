@@ -971,16 +971,18 @@ function mostrarTP(trabajo, boton) {
 
     else if (trabajo.tipo === "video") {
 
-        reproductor.src = new URL(
-            trabajo.archivo,
-            window.location.href
-        ).href;
+    contenidoVideo.style.display = "block";
 
-        contenidoVideo.style.display = "block";
+    reproductor.src = trabajo.archivo;
+    reproductor.type = "video/mp4";
 
-        reproductor.load();
+    reproductor.load();
 
-    }
+    reproductor.play().catch(error => {
+        console.log("No se pudo reproducir:", error);
+    });
+
+}
 
     // ACTUALIZAR SELECCION DEL MENU
 
