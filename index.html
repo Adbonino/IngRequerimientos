@@ -640,7 +640,7 @@ const unidades = [
 
 {
     titulo: "Ensayo - Lenguaje Natural y Especificación de Requerimientos",
-    tipo: "texto",
+    tipo: "html",
     archivo: "",
     descripcion: `
         <h3>Pregunta 1 - Términos específicos de un dominio</h3>
@@ -1016,6 +1016,14 @@ function mostrarTP(trabajo, boton) {
         contenidoTexto.style.display = "block";
 
     }
+
+		// MOSTRAR HTML
+else if (trabajo.tipo === "html") {
+
+    contenidoTexto.innerHTML = trabajo.contenido;
+    contenidoTexto.style.display = "block";
+
+}
 
     // MOSTRAR VIDEO
 
