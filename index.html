@@ -905,18 +905,17 @@ function mostrarTP(trabajo, boton) {
     const inicio = document.getElementById("inicio");
     const contenidoTexto = document.getElementById("contenido-texto");
     const contenidoVideo = document.getElementById("contenido-video");
+    const reproductor = document.getElementById("reproductor-video");
 
-	const reproductor = document.getElementById("reproductor-video");
-
-reproductor.pause();
-reproductor.removeAttribute("src");
-reproductor.load();
+    // Detener y limpiar video anterior
+    reproductor.pause();
+    reproductor.removeAttribute("src");
+    reproductor.load();
 
     titulo.textContent = trabajo.titulo;
-
     descripcion.innerHTML = trabajo.descripcion || "";
 
-    /* OCULTAR TODOS LOS VISORES */
+    // OCULTAR TODOS LOS VISORES
 
     pdf.style.display = "none";
     pdf.src = "";
@@ -925,11 +924,10 @@ reproductor.load();
     contenidoTexto.innerHTML = "";
 
     contenidoVideo.style.display = "none";
-    contenidoVideo.innerHTML = "";
 
     inicio.style.display = "none";
 
-    /* MOSTRAR PDF */
+    // MOSTRAR PDF
 
     if (trabajo.tipo === "pdf") {
 
@@ -938,47 +936,48 @@ reproductor.load();
 
     }
 
-    /* MOSTRAR WORD */
+    // MOSTRAR WORD
 
     else if (trabajo.tipo === "word") {
 
-    const urlArchivo = new URL(
-        trabajo.archivo,
-        window.location.href
-    ).href;
+        const urlArchivo = new URL(
+            trabajo.archivo,
+            window.location.href
+        ).href;
 
-    pdf.src =
-        "https://view.officeapps.live.com/op/embed.aspx?src=" +
-        encodeURIComponent(urlArchivo);
+        pdf.src =
+            "https://view.officeapps.live.com/op/embed.aspx?src=" +
+            encodeURIComponent(urlArchivo);
 
-    pdf.style.display = "block";
+        pdf.style.display = "block";
 
-}
-    /* MOSTRAR TEXTO */
+    }
+
+    // MOSTRAR TEXTO
 
     else if (trabajo.tipo === "texto") {
 
-        contenidoTexto.innerHTML = trabajo.contenido || "";
+        contenidoTexto.innerHTML = trabajo.descripcion || "";
         contenidoTexto.style.display = "block";
 
     }
 
-    /* MOSTRAR VIDEO */
+    // MOSTRAR VIDEO
 
-   else if (trabajo.tipo === "video") {
+    else if (trabajo.tipo === "video") {
 
-    const reproductor = document.getElementById("reproductor-video");
+        reproductor.src = new URL(
+            trabajo.archivo,
+            window.location.href
+        ).href;
 
-    reproductor.src = new URL(
-        trabajo.archivo,
-        window.location.href
-    ).href;
+        contenidoVideo.style.display = "block";
 
-    contenidoVideo.style.display = "block";
+        reproductor.load();
 
-}
+    }
 
-    /* ACTUALIZAR SELECCION DEL MENU */
+    // ACTUALIZAR SELECCION DEL MENU
 
     document.querySelectorAll(".tp").forEach(item => {
         item.classList.remove("seleccionado");
@@ -987,6 +986,8 @@ reproductor.load();
     boton.classList.add("seleccionado");
 
 }
+
+
 
 /* =====================================================
    INICIAR
