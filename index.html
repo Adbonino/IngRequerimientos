@@ -950,7 +950,6 @@ function generarMenu() {
    MOSTRAR TRABAJO PRACTICO
    ===================================================== */
 
-
 function mostrarTP(trabajo, boton) {
 
     const titulo = document.getElementById("titulo-tp");
@@ -962,13 +961,19 @@ function mostrarTP(trabajo, boton) {
     const contenidoVideo = document.getElementById("contenido-video");
     const reproductor = document.getElementById("reproductor-video");
 
-    // Detener y limpiar video anterior
+    // DETENER Y LIMPIAR VIDEO ANTERIOR
+
     reproductor.pause();
     reproductor.removeAttribute("src");
     reproductor.load();
 
+    // MOSTRAR TITULO Y DESCRIPCION
+
     titulo.textContent = trabajo.titulo;
-    descripcion.innerHTML = trabajo.descripcion || "";
+
+    // En HTML la descripción se muestra dentro del visor
+    descripcion.innerHTML =
+        trabajo.tipo === "html" ? "" : (trabajo.descripcion || "");
 
     // OCULTAR TODOS LOS VISORES
 
@@ -1017,30 +1022,44 @@ function mostrarTP(trabajo, boton) {
 
     }
 
-		// MOSTRAR HTML
-else if (trabajo.tipo === "html") {
+    // MOSTRAR HTML
 
-    contenidoTexto.innerHTML = trabajo.contenido;
-    contenidoTexto.style.display = "block";
+    else if (trabajo.tipo === "html") {
 
-}
+        contenidoTexto.innerHTML = trabajo.descripcion || "";
+        contenidoTexto.style.display = "block";
+
+    }
 
     // MOSTRAR VIDEO
 
     else if (trabajo.tipo === "video") {
 
-    contenidoVideo.style.display = "block";
+        contenidoVideo.style.display = "block";
 
-    reproductor.src = trabajo.archivo;
-    reproductor.type = "video/mp4";
+        reproductor.src = trabajo.archivo;
+        reproductor.type = "video/mp4";
 
-    reproductor.load();
+        reproductor.load();
 
-    reproductor.play().catch(error => {
-        console.log("No se pudo reproducir:", error);
+        reproductor.play().catch(error => {
+            console.log("No se pudo reproducir:", error);
+        });
+
+    }
+
+    // ACTUALIZAR SELECCION DEL MENU
+
+    document.querySelectorAll(".tp").forEach(item => {
+        item.classList.remove("seleccionado");
     });
 
+    boton.classList.add("seleccionado");
+
 }
+
+
+
 
     // ACTUALIZAR SELECCION DEL MENU
 
