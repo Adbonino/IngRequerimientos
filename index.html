@@ -635,6 +635,128 @@ const unidades = [
                     </p>
                 `
             },
+
+{
+    titulo: "Ensayo - Lenguaje Natural y Especificación de Requerimientos",
+    tipo: "texto",
+    archivo: "",
+    descripcion: `
+        <h3>Ensayo - Lenguaje Natural y Especificación de Requerimientos</h3>
+
+        <h3>Pregunta 1 - Términos específicos de un dominio</h3>
+
+        <p>
+            <strong>Consigna:</strong>
+            Identifique algún término o expresión específica de un dominio
+            del cual haya participado en el desarrollo de software, en donde
+            el término o expresión tenía una definición precisa diferente
+            del sentido común.
+        </p>
+
+        <p>
+            Por ejemplo, en derecho, "resolver" es dejar sin efecto un negocio
+            jurídico válido. Mientras que normalmente "resolver" es encontrar
+            una solución o respuesta para un problema, una dificultad o una duda.
+        </p>
+
+        <h4>Respuesta</h4>
+
+        <p>
+            <strong>Bloquear:</strong> en el lenguaje cotidiano significa impedir
+            el paso o el acceso, mientras que en un sistema de alquiler de
+            vehículos, <strong>bloquear un vehículo</strong> puede significar
+            impedir que se alquile durante un período determinado.
+        </p>
+
+        <hr>
+
+        <h3>Pregunta 2 - Especificación en lenguaje natural</h3>
+
+        <p>
+            <strong>Consigna:</strong>
+            Seleccione alguna especificación en lenguaje natural de alrededor
+            de 10 líneas, la cual haya utilizado, ya sea porque la haya escrito
+            o porque la tuvo que entender, y reescriba la misma a partir de las
+            guías vistas en el video de estilos de redacción.
+        </p>
+
+        <h4>Respuesta</h4>
+
+        <h4>Especificación original</h4>
+
+        <p>
+            El sistema tiene que permitir que los clientes alquilen un vehículo.
+            El cliente podrá elegir el auto que más le guste y poner cuándo lo
+            quiere retirar y cuándo lo va a devolver. El sistema tiene que fijarse
+            si el vehículo está libre y si se puede alquilar en esas fechas.
+            También tiene que calcular cuánto va a salir el alquiler según los
+            días y el precio por día. Si el auto no está disponible, se le tiene
+            que avisar al cliente para que elija otro. Si está todo bien, se guarda
+            el alquiler y el cliente puede ver los datos de la reserva. Además,
+            el sistema debe controlar que no se alquile el mismo vehículo a dos
+            personas en las mismas fechas.
+        </p>
+
+        <h4>Especificación reescrita</h4>
+
+        <ol>
+            <li>
+                El sistema deberá permitir que el cliente seleccione un
+                vehículo disponible.
+            </li>
+
+            <li>
+                El cliente deberá ingresar la fecha de inicio y la fecha
+                de finalización del alquiler.
+            </li>
+
+            <li>
+                El sistema deberá verificar que la fecha de finalización
+                sea posterior a la fecha de inicio.
+            </li>
+
+            <li>
+                El sistema deberá comprobar que el vehículo esté disponible
+                durante todo el período solicitado.
+            </li>
+
+            <li>
+                El sistema deberá calcular el importe total del alquiler
+                según la cantidad de días y la tarifa diaria del vehículo.
+            </li>
+
+            <li>
+                Si las fechas son incorrectas, el sistema deberá informar
+                el error al cliente.
+            </li>
+
+            <li>
+                Si el vehículo no está disponible, el sistema deberá informar
+                la situación y permitir que el cliente seleccione otro vehículo.
+            </li>
+
+            <li>
+                Si los datos son correctos, el sistema deberá registrar el
+                alquiler en la base de datos.
+            </li>
+
+            <li>
+                El sistema deberá impedir que un mismo vehículo tenga dos
+                alquileres superpuestos en el tiempo.
+            </li>
+
+            <li>
+                Una vez registrado el alquiler, el sistema deberá permitir
+                que el cliente consulte los datos de su reserva.
+            </li>
+        </ol>
+    `
+},
+
+
+
+
+			
 {
                 titulo: "Simulación - Obtención de Requerimientos con IA",
                 tipo: "pdf",
