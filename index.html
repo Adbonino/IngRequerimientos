@@ -79,6 +79,24 @@ aside h2 {
     border-radius: 5px;
 }
 
+    .boton-inicio {
+        width: 100%;
+        border: none;
+        background: #343b46;
+        color: white;
+        padding: 13px;
+        text-align: left;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-bottom: 12px;
+    }
+
+        .boton-inicio:hover {
+            background: #4a5260;
+        }
+
 .unidad-titulo:hover {
     background: #c9beaf;
 }
@@ -247,6 +265,11 @@ footer {
 
     <aside>
         <h2>Contenido</h2>
+
+        <button onclick="mostrarInicio()" class="boton-inicio">
+            🏠 Inicio
+        </button>
+
         <div id="menu"></div>
     </aside>
 
@@ -1052,7 +1075,55 @@ else if (trabajo.tipo === "html") {
 
 }
 
+function mostrarInicio() {
 
+    const titulo = document.getElementById("titulo-tp");
+    const descripcion = document.getElementById("descripcion-tp");
+
+    const pdf = document.getElementById("pdf");
+    const inicio = document.getElementById("inicio");
+    const contenidoTexto = document.getElementById("contenido-texto");
+    const contenidoVideo = document.getElementById("contenido-video");
+    const reproductor = document.getElementById("reproductor-video");
+
+    // Detener video
+    reproductor.pause();
+    reproductor.removeAttribute("src");
+    reproductor.load();
+
+    // Restaurar título y presentación
+    titulo.textContent = "Bienvenido a mi portfolio";
+
+    descripcion.innerHTML = `
+        <p>
+            En este espacio se presentan los trabajos prácticos
+            realizados durante la cursada de Ingeniería de
+            Requerimientos de la Universidad Abierta Interamericana.
+        </p>
+
+        <p>
+            Seleccioná una unidad del menú lateral para consultar
+            los trabajos correspondientes.
+        </p>
+    `;
+
+    // Ocultar los contenidos
+    pdf.style.display = "none";
+    pdf.src = "";
+
+    contenidoTexto.style.display = "none";
+    contenidoTexto.innerHTML = "";
+
+    contenidoVideo.style.display = "none";
+
+    // Mostrar inicio
+    inicio.style.display = "flex";
+
+    // Quitar selección de los TP
+    document.querySelectorAll(".tp").forEach(item => {
+        item.classList.remove("seleccionado");
+    });
+}
 
 /* =====================================================
    INICIAR
